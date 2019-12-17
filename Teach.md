@@ -1,0 +1,1 @@
+Ideally it would be great if a teacher was able to monitor the activity of their class. It would be great to allow someone to upload their own recordings, cree words, and translations.
