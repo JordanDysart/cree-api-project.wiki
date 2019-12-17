@@ -1,1 +1,1 @@
-The API will provide the information to the mobile devices in use. First iteration of this will only require that we provide basic words, translation, and file location for audio.
+The API will provide the information to the mobile devices in use. First iteration of this will only require that we provide cree word, translation, and file location for audio.
